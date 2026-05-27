@@ -7,4 +7,6 @@ echo "You can run this script by saving it to a file and executing it in the ter
 echo "Have fun learning bash scripting!"
 echo "Happy coding!"
 
+This is extra line added in remote repo
+
 # End of the Hello World script
